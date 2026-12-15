@@ -1,0 +1,6 @@
+{
+  "name": "didu's technology",
+  "description": "Custom software solutions for small businesses to streamline daily operations, customer management, inventory, and invoicing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
